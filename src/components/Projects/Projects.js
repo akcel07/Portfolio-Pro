@@ -9,6 +9,7 @@ import blockworldImg from "../../Assets/Projects/blockworld.png";
 import blackjackImg from "../../Assets/Projects/blackjack.jpg";
 import navaleImg from "../../Assets/Projects/bataille_navale.jpg";
 import todoImg from "../../Assets/Projects/todolist.png";
+import ligue1Img from "../../Assets/Projects/ligue1.png";
 
 function Projects() {
   return (
@@ -70,6 +71,16 @@ function Projects() {
               title="TodoList"
               description="Application desktop de gestion de tâches. Focus sur la persistance des données et la création d'une interface utilisateur intuitive pour le suivi d'objectifs."
               ghLink="https://github.com/akcel07/TodoList"
+            />
+          </Col>
+
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={ligue1Img}
+              isBlog={false}
+              title="Analyse de la Ligue 1"
+              description="Analyse de données en Python (Pandas, Matplotlib, Jupyter) sur 5 saisons de Ligue 1 pour mesurer l'effet de jouer à domicile : nettoyage, regroupement des données et visualisation."
+              ghLink="https://github.com/akcel07/ligue1-avantage-domicile"
             />
           </Col>
 
